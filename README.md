@@ -41,25 +41,20 @@
 <img align="left" alt="Grafana" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg"/>
 <img align="left" alt="PyTorch" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"/>
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-<br />
-<br />
-<br />
-
+<br clear="left" />
 
 ### 📊 Stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrMarioo&theme=dark&include_all_commits=true&count_private=true&show_icons=true" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=MrMarioo&theme=dark" />
+  <img height="165" alt="GitHub stats" src="./profile/stats.svg" />
+  <img height="165" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=MrMarioo&theme=dark" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrMarioo&theme=dark&layout=compact&langs_count=8" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MrMarioo&theme=onedark&no-frame=true&row=1&column=7" />
+  <img alt="Top languages" src="./profile/top-langs.svg" />
 </p>
 
-### 🔥 GitHub Activity
-![](https://github-readme-activity-graph.vercel.app/graph?username=MrMarioo&theme=react-dark)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
+### 🐍 Contribution Graph
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+  <img alt="Contribution snake" src="./profile/snake-dark.svg" />
+</picture>
